@@ -8,7 +8,12 @@ Research implementation accompanying the manuscript:
 Indian Institute of Science, Bengaluru, India.
 
 **Manuscript status:** Under review.
+## Research Materials
 
+- [Research Summary (2 pages)](Perfusion_MRI_Research_Summary.pdf)
+- [Submitted Manuscript](Perfusion_MRI_Submitted_Manuscript.pdf)
+- Source code and implementation instructions are
+  available in this repository.
 ## Overview
 
 Dynamic susceptibility contrast (DSC) MRI estimates cerebral perfusion by deconvolving measured tissue concentration curves with an arterial input function (AIF). This inverse problem is ill-conditioned and sensitive to measurement noise.
