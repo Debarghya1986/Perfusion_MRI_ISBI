@@ -202,7 +202,7 @@ This is a simulation study. Validation on real DSC-MRI data remains future work.
 
 Debarghya Nandi, Trishit Mukherjee, and Kunal N. Chaudhury.
 
-*Under review. The manuscript will be made available following the appropriate publication or preprint release.*
+*Under review. The submitted manuscript and a two-page research summary are available in the Research Materials section above.*
 
 ## Citation
 
