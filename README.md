@@ -10,6 +10,7 @@ Indian Institute of Science, Bengaluru, India.
 **Manuscript status:** Under review.
 ## Research Materials
 
+- [Project Page](https://debarghya1986.github.io/projects/red-ccd.html)
 - [Research Summary (2 pages)](Perfusion_MRI_Research_Summary.pdf)
 - [Submitted Manuscript](Perfusion_MRI_Submitted_Manuscript.pdf)
 - Source code and implementation instructions are
